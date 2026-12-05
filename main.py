@@ -1,6 +1,6 @@
 import os
 
-ENTRY = """The dialog's OK button slides left every time your cursor nears it, then greys out when you tab to it."""
+ENTRY = """The form cleared itself when you pressed Enter, and Enter was the only way forward."""
 
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
