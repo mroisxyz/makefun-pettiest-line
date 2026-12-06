@@ -1,6 +1,6 @@
 import os
 
-ENTRY = """The form cleared itself when you pressed Enter, and Enter was the only way forward."""
+ENTRY = """Clicked Don't Save. It saved anyway, as Untitled(2)."""
 
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
